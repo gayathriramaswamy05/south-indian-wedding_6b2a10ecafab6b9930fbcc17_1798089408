@@ -1,0 +1,1 @@
+A Flask-based South Indian traditional jewellery e-commerce web application with user registration, login, jewellery collections, wishlist, shopping cart, quiz, coupon system and checkout. Built using Python Flask, HTML, CSS, JavaScript, AWS EC2 and DynamoDB.
